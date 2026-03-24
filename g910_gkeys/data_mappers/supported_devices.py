@@ -6,7 +6,7 @@ class DeviceEventInterface:
     macroKeys: dict  # dict[bytes, str]
     memoryKeys: dict  # dict[bytes, str]
     memoryKeysLEDs = dict()  # dict[str, bytes]
-    mediaKeys: dict  # dict[bytes, str] | only in use when in libUSB mode (kernel driver unloaded)
+    mediaKeys: dict  # dict[bytes, str]
     releaseEvents: dict  # dict[str, bytes]
 
     # Following is sent to disable the default G keys mapping
